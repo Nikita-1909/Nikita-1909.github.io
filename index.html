@@ -1,1 +1,199 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikita Gurav | Career Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2rem;
+    }
+    h1 {
+      font-size: 2.2rem;
+      color: #fff;
+    }
+    .subtitle {
+      color: var(--accent);
+      font-size: 1.1rem;
+      margin-top: 0.3rem;
+    }
+    .bio {
+      margin-top: 1rem;
+      color: var(--text-muted);
+    }
+    section {
+      margin-bottom: 2.5rem;
+    }
+    h2 {
+      font-size: 1.4rem;
+      color: #fff;
+      margin-bottom: 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    /* Timeline / Experience */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+    .item {
+      background: var(--card-bg);
+      padding: 1.25rem 1.5rem;
+      border-radius: 8px;
+      border-left: 4px solid var(--accent);
+    }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 0.3rem;
+    }
+    .role {
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+    .date {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+    .company {
+      color: var(--accent);
+      font-size: 0.95rem;
+      margin-bottom: 0.6rem;
+    }
+    .details {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      padding-left: 1.2rem;
+    }
+    .details li {
+      margin-bottom: 0.3rem;
+    }
+    /* Skills */
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    .badge {
+      background: #334155;
+      padding: 0.4rem 0.8rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    /* Footer */
+    footer {
+      text-align: center;
+      padding-top: 2rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Nikita Gurav</h1>
+      <p class="subtitle">Software Engineer | Backend & Enterprise Development</p>
+      <p class="bio">
+        Computer Engineering graduate with hands-on experience in Java, SQL, Linux administration, and enterprise automation. Focused on building reliable, scalable services and backend systems.
+      </p>
+    </header>
+
+    <section>
+      <h2>Career History & Experience</h2>
+      <div class="timeline">
+        <div class="item">
+          <div class="item-header">
+            <span class="role">Software Engineer</span>
+            <span class="date">Present</span>
+          </div>
+          <div class="company">Infosys &bull; Pune, India</div>
+          <ul class="details">
+            <li>Developing and maintaining enterprise backend components and data queries using Java and SQL.</li>
+            <li>Collaborating on operational tracking, vulnerability remediations, and system reliability workflows.</li>
+            <li>Working within Linux server environments and leveraging automation practices.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education & Certifications</h2>
+      <div class="timeline">
+        <div class="item">
+          <div class="item-header">
+            <span class="role">Bachelor of Engineering in Computer Engineering</span>
+          </div>
+          <div class="company">University / Institute</div>
+          <p class="details" style="padding-left: 0;">Comprehensive core study across Data Structures, Algorithms, Database Management Systems, and Computer Networks.</p>
+        </div>
+        <div class="item">
+          <div class="item-header">
+            <span class="role">Technical Certifications</span>
+          </div>
+          <ul class="details">
+            <li>Enterprise Java Development & SQL Architecture</li>
+            <li>Linux System Administration & Ansible Automation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills & Technologies</h2>
+      <div class="skills-grid">
+        <span class="badge">Java</span>
+        <span class="badge">SQL (PostgreSQL / MySQL / Oracle)</span>
+        <span class="badge">Linux Administration</span>
+        <span class="badge">Ansible</span>
+        <span class="badge">Git & Version Control</span>
+        <span class="badge">REST APIs</span>
+        <span class="badge">Vulnerability Remediation</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>Connect: <a href="https://github.com/Nikita-1909">GitHub Profile</a> &bull; <a href="mailto:your-email@example.com">Email</a></p>
+    </footer>
+  </div>
+</body>
+</html>
